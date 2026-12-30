@@ -1,0 +1,65 @@
+[metadata]
+name = "Flynt Light"
+author = "Flynt Theme"
+origin_url = "https://github.com/flynt-theme/flynt-wezterm"
+
+[colors]
+foreground = "#3D3228"
+background = "#FAF6E9"
+
+cursor_bg = "#8B5F05"
+cursor_border = "#8B5F05"
+cursor_fg = "#FAF6E9"
+
+selection_bg = "#E2DCCB"
+selection_fg = "#1A1512"
+
+scrollbar_thumb = "#D2CCBC"
+split = "#E2DCCB"
+compose_cursor = "#9D4C14"
+
+ansi = [
+  "#EFEAD9",
+  "#A7281B",
+  "#636912",
+  "#8B5F05",
+  "#236489",
+  "#803F75",
+  "#056C65",
+  "#3D3228",
+]
+
+brights = [
+  "#BEB7A7",
+  "#86160B",
+  "#4C5203",
+  "#6C4903",
+  "#134E6E",
+  "#662D5D",
+  "#00544E",
+  "#1A1512",
+]
+
+[colors.tab_bar]
+background = "#EFEAD9"
+
+[colors.tab_bar.active_tab]
+bg_color = "#E2DCCB"
+fg_color = "#8B5F05"
+intensity = "Bold"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#EFEAD9"
+fg_color = "#7F705F"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#E2DCCB"
+fg_color = "#3D3228"
+
+[colors.tab_bar.new_tab]
+bg_color = "#EFEAD9"
+fg_color = "#7F705F"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#E2DCCB"
+fg_color = "#8B5F05"

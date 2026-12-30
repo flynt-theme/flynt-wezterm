@@ -1,0 +1,69 @@
+---
+output: flynt-{{ .variant }}.toml
+---
+{{- $bright := "300" }}{{- $label := "Dark" }}{{- if eq .variant "light" }}{{- $bright = "700" }}{{- $label = "Light" }}{{- end -}}
+[metadata]
+name = "Flynt {{ $label }}"
+author = "Flynt Theme"
+origin_url = "https://github.com/flynt-theme/flynt-wezterm"
+
+[colors]
+foreground = "{{ .tx2 }}"
+background = "{{ .bg }}"
+
+cursor_bg = "{{ .amber }}"
+cursor_border = "{{ .amber }}"
+cursor_fg = "{{ .bg }}"
+
+selection_bg = "{{ .bg3 }}"
+selection_fg = "{{ .tx }}"
+
+scrollbar_thumb = "{{ .bg4 }}"
+split = "{{ .bg3 }}"
+compose_cursor = "{{ .clay }}"
+
+ansi = [
+  "{{ .bg2 }}",
+  "{{ .ember }}",
+  "{{ .moss }}",
+  "{{ .amber }}",
+  "{{ .delft }}",
+  "{{ .plum }}",
+  "{{ .teal }}",
+  "{{ .tx2 }}",
+]
+
+brights = [
+  "{{ .bg5 }}",
+  "{{ index (index .shades "ember") $bright }}",
+  "{{ index (index .shades "moss") $bright }}",
+  "{{ index (index .shades "amber") $bright }}",
+  "{{ index (index .shades "delft") $bright }}",
+  "{{ index (index .shades "plum") $bright }}",
+  "{{ index (index .shades "teal") $bright }}",
+  "{{ .tx }}",
+]
+
+[colors.tab_bar]
+background = "{{ .bg2 }}"
+
+[colors.tab_bar.active_tab]
+bg_color = "{{ .bg3 }}"
+fg_color = "{{ .amber }}"
+intensity = "Bold"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "{{ .bg2 }}"
+fg_color = "{{ .tx4 }}"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "{{ .bg3 }}"
+fg_color = "{{ .tx2 }}"
+
+[colors.tab_bar.new_tab]
+bg_color = "{{ .bg2 }}"
+fg_color = "{{ .tx4 }}"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "{{ .bg3 }}"
+fg_color = "{{ .amber }}"
