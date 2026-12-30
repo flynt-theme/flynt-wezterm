@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [WezTerm](https://wezterm.org).
 
+![Flynt dark and light](assets/screenshot.png)
+
 ## Install
 
 ### 1. Copy theme files
